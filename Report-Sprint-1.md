@@ -50,7 +50,7 @@
 
   
 
-## การวิเคราะห์ปัญหาและการแก้ไข (Problem Analysis and Solutions)
+## การวิเคราะห์ปัญหาและการแก้ไข (Problem Analysis and Solutions)   เหลือข้อนี้แหละ
 
 1. **ปัญหาในการ Fork Repository:**  
    - **ปัญหา:** ในขั้นตอนการ fork repository บางสมาชิกพบปัญหาเกี่ยวกับสิทธิ์การเข้าถึง  
