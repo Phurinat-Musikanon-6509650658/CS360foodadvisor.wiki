@@ -15,9 +15,9 @@
 
 ใน Sprint 1 กลุ่มของเราได้ทำงานดังนี้:
 
-1. **Fork Repository:**  
-   ทีมของเราได้ fork repository ต้นฉบับของคลาสไปยัง repository ของกลุ่มบน GitHub โดยใช้บัญชีของ Alice  
-   - **Alice:** Setup repository ของกลุ่มโดยการ fork มาจาก repository ต้นฉบับ และตรวจสอบสิทธิ์การเข้าถึงของสมาชิกในทีม  
+1. **สร้าง Repository สําหรับ Term project ใน GitHub:**  
+   ทีมของเราได้สร้าง repository ของกลุ่มบน GitHub โดยใช้บัญชีของ ปูม  
+   - **ปูม:** ตั้ง Repository สําหรับ Term project ใน GitHub และเชิญสมาชิกในกลุ่มทุกคนเข้าร่วมเป็นสมาชิก  
    - **ทุกคน:** ทำการ clone repository ที่ Alice ได้ fork มาที่เครื่องของตนเอง และยืนยันว่าทุกคนสามารถเข้าถึง repository ได้ถูกต้อง
 
 2. **Local Setup:**  
