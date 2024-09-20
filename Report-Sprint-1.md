@@ -1,6 +1,6 @@
 # Sprint Summary Report: Sprint 1
 
-**ชื่อกลุ่ม:** ยังไม่มีชื่อ  
+**ชื่อกลุ่ม:** ยังไม่เสร็จ  
 
 **สมาชิกในกลุ่ม:**  
 1. นายธนาเดช ปานเนียม 6509650435 (หมี)
@@ -17,11 +17,12 @@
 
 1. **สร้าง Repository สําหรับ Term project ใน GitHub:**  
    ทีมของเราได้สร้าง repository ของกลุ่มบน GitHub โดยใช้บัญชีของ ปูม  
-   - **ปูม:** ตั้ง Repository สําหรับ Term project ใน GitHub และเชิญสมาชิกในกลุ่มทุกคนเข้าร่วมเป็นสมาชิก  
-   - **ทุกคน:** ทำการ clone repository ที่ Alice ได้ fork มาที่เครื่องของตนเอง และยืนยันว่าทุกคนสามารถเข้าถึง repository ได้ถูกต้อง
+   - **ปูม:** สร้าง Repository สําหรับ Term project ใน GitHub และเชิญสมาชิกในกลุ่มทุกคนเข้าร่วมเป็นสมาชิก 
+   - **ทุกคน:** ทำการ clone repository ที่ ปูมได้สร้าง มาที่เครื่องของตนเอง และยืนยันว่าทุกคนสามารถเข้าถึง repository ได้ถูกต้อง
+   - **ปูม:** เอา code front end - back end ลง Github
 
 2. **Local Setup:**  
-   ทีมได้ clone repository ที่ fork มาไปยังเครื่องของสมาชิกทุกคน และทำการติดตั้ง dependencies ที่จำเป็น เช่น Node.js และ npm packages  
+   ทีมได้ clone repository ที่ สร้าง มาไปยังเครื่องของสมาชิกทุกคน และทำการติดตั้ง dependencies ที่จำเป็น เช่น Node.js และ npm packages  
    - **Alice:** ใช้คำสั่ง `npm install` เพื่อติดตั้ง dependencies และทดสอบการรันแอปพลิเคชันด้วยคำสั่ง `npm start`  
    - **Bob:** แก้ไขปัญหาที่เกิดขึ้นระหว่างการติดตั้ง เช่น ปัญหา version mismatch ของ dependencies  
    - **Chris:** ตรวจสอบและทำการปรับปรุง `README.md` เพื่อให้มีข้อมูลการติดตั้งที่ครบถ้วน  
