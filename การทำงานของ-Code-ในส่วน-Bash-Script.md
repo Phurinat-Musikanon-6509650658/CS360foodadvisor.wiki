@@ -1,3 +1,4 @@
+# Bash Script
 ```
 #!/bin/bash                            สคริปต์ควรทำงานในเชลล์ Bash
 check_status() { 
