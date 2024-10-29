@@ -1,4 +1,4 @@
-# Sprint Summary Report: Sprint 1
+# Sprint Summary Report: Sprint 2
 
 **ชื่อกลุ่ม:** passFgotA
 
