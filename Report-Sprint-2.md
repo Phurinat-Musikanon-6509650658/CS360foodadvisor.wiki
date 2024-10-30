@@ -38,7 +38,9 @@
    - ทางทีมได้นำคำแนะนำที่อาจารย์และ TA มาปรับใช้ใน sprint2 นี้ได้อย่างสมบูรณ์
   
 ## การวิเคราะห์ปัญหาและการแก้ไข (Problem Analysis and Solutions)   
-1. การกำหนด node version บน 
+1. ปัญหาการรัน Unit test บน github action
+   - Problem : ไฟล์ yml ที่เราเขียนการรัน Unit test เมื่อ commit ขึ้นไปแล้ว Git Action ขึ้นรันไม่ผ่าน
+   - Solution : copy file yml จาก Branch develop จากนั้นสร้าง Branch ใหม่ชื่อ develop-test ละ paste เข้าไปในไฟล์ yml แล้วทำการรัน ปรากฏว่ารันผ่าน
 
 ## การประเมินผลของทีม (Team Evaluation)
 
