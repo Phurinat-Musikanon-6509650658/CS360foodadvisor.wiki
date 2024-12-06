@@ -14,7 +14,7 @@
 ## การสรุปงานที่ทำใน Sprint (Summary of Tasks Completed)
 
 ใน Sprint 3 กลุ่มของเราได้ทำงานดังนี้:
-1. Docker Container:**     
+1. **Docker Container:**     
    - **พี/ปูม/หมี:** เขียน Dockerfile สำหรับ front-end
    - **ปูม:** เพิ่ม Token และ Username ของ Docker ไว้ใน Secret Action
    - **เพชร/บูม:** ทำการตรวจสอบบน Git Action ว่าทำงานได้ตามปกติไหม
