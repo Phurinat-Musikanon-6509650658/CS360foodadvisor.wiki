@@ -32,9 +32,9 @@
    - **ทุกคน:** ตรวจสอบบน Git Action ว่า workflows ชื่อ CIworkflow.yml สามารถรันผ่านป่าว เมื่อรันผ่านแล้ว ถือว่าเป็นการจบกระบวนการ
 
 4. **Document:**     
-   - **ปูม/เพชร:** ช่วยกันเขียน readME
+   - **ปูม/เพชร:** ช่วยกันเขียน readME sprint3
    - **ปูม/บูม:** ช่วยกันเขียน wiki
-   - **ปูม/เพชร/บูม:** ทำ Project Report Submission (PDF)
+   - **ปูม/เพชร/บูม:** ทำ Project Report Submission (PDF) 
    - **หมี:** แก้ไข readME จาก comment ของอาจารย์และพี่ TA เน้นแก้ไขตาม Rubric ของ Sprint1 และ Sprint2
 
 5. **ประเมินการทำงานร่วมกันระหว่างสมาชิกในกลุ่ม และจัดทำสรุปการดำเนินงานของ Sprint 3**      
@@ -44,8 +44,8 @@
   
 ## การวิเคราะห์ปัญหาและการแก้ไข (Problem Analysis and Solutions)   
 1. การแก้ Hard code 
-   - Problem : ไฟล์ yml ที่เราเขียนการรัน Unit test เมื่อ commit ขึ้นไปแล้ว Git Action ขึ้นรันไม่ผ่าน
-   - Solution : copy file yml จาก Branch develop จากนั้นสร้าง Branch ใหม่ชื่อ develop-test ละ paste เข้าไปในไฟล์ yml แล้วทำการรัน ปรากฏว่ารันผ่าน
+   - Problem : ไฟล์ yml ที่เราเขียนการรันทั้ง CIworkflow และ CDworkflow เมื่อ commit ขึ้นไปแล้ว Git Action ขึ้นรันไม่ผ่าน
+   - Solution : แก้ไขและทำการ copy file yml จาก Branch develop_docker_ci และ develop_cd_workflow จากนั้นทำการ merge เข้า branch main Git Action ถึงจะขึ้น
 
 ## การประเมินผลของทีม (Team Evaluation)
 
